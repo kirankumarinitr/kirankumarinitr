@@ -6,7 +6,7 @@
 ---
 
 ## 👋 Hi there, I'm Kiran Kumari!
-💻 I'm an SAP CPI Developer at Incture Technologies with 2 years of hands-on experience in **SAP Integration Suite, SAP BTP, and Groovy**. I migrate SAP PI/PO and Dell Boomi landscapes to CPI, and build secure iFlows that connect SAP S/4HANA, ECC and SuccessFactors with third-party systems.
+💻 I'm an SAP CPI Developer with 2 years of hands-on experience in **SAP Integration Suite, SAP BTP, and Groovy**. I migrate SAP PI/PO and Dell Boomi landscapes to CPI, and build secure iFlows that connect SAP S/4HANA, ECC and SuccessFactors with third-party systems.
 
 ## When I integrate, I rely on
 
