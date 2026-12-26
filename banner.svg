@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-label="Kiran Kumari, SAP CPI Developer: Integration Suite, PI/PO and Boomi to CPI migration">
+<defs><radialGradient id="b" cx=".8" cy=".42" r=".75"><stop offset="0" stop-color="#0c3c92"/><stop offset=".5" stop-color="#06164a"/><stop offset="1" stop-color="#030a22"/></radialGradient><linearGradient id="n"><stop offset="0" stop-color="#19b5ff"/><stop offset="1" stop-color="#3d6bff"/></linearGradient><linearGradient id="u"><stop offset="0" stop-color="#1c8cff"/><stop offset="1" stop-color="#1c8cff" stop-opacity="0"/></linearGradient><linearGradient id="f" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#000"/></linearGradient><pattern id="d" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1.8" fill="#2f7bff"/></pattern><mask id="m"><rect width="320" height="200" fill="url(#f)"/></mask></defs>
+<rect width="1200" height="480" rx="10" fill="url(#b)"/><rect width="320" height="200" fill="url(#d)" mask="url(#m)" opacity=".5"/>
+<g fill="none" stroke="#2468d8" stroke-width="1.2" opacity=".6"><path d="M430 52h60l32-32h70M640 84h50l28-46h110M1090 30l-24 28h-80"/><circle cx="430" cy="52" r="3"/><circle cx="640" cy="84" r="3"/><circle cx="1090" cy="30" r="3"/></g>
+
+<g font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" fill="#fff"><text x="76" y="158" font-size="78" font-weight="700" textLength="220" lengthAdjust="spacingAndGlyphs">Kiran</text><text x="318" y="158" font-size="78" font-weight="700" font-style="italic" fill="url(#n)" textLength="290" lengthAdjust="spacingAndGlyphs">Kumari</text>
+<text x="76" y="210" font-size="22" textLength="190" lengthAdjust="spacingAndGlyphs" font-weight="600">SAP CPI Developer</text>
+<path d="M279 192v22" stroke="#2f9bff" stroke-width="2"/>
+<text x="292" y="210" font-size="22" textLength="168" lengthAdjust="spacingAndGlyphs" font-weight="600">Integration Suite</text>
+<path d="M473 192v22" stroke="#2f9bff" stroke-width="2"/>
+<text x="486" y="210" font-size="22" textLength="82" lengthAdjust="spacingAndGlyphs" font-weight="600">SAP BTP</text>
+<text x="76" y="254" font-size="20" textLength="520" lengthAdjust="spacingAndGlyphs" fill="#dbe6ff">Connecting enterprise systems with <tspan fill="#35a4ff" font-weight="600">reliable, secure iFlows.</tspan></text>
+<path d="M76 292h200" stroke="#1c8cff" stroke-width="3"/>
+<path transform="translate(76 322) scale(1.25)" d="M4 7h13M13 3l4 4-4 4M20 17H7M11 13l-4 4 4 4" fill="none" stroke="#2f9bff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="76" y="380" font-size="16" textLength="98" lengthAdjust="spacingAndGlyphs" fill="#e6eeff">PI/PO to CPI</text>
+<path d="M196 322v62" stroke="#24458c"/>
+<path transform="translate(218 322) scale(1.25)" d="M5 3h6v6H5zM13 15h6v6h-6zM8 9v9h5" fill="none" stroke="#2f9bff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="218" y="380" font-size="16" textLength="98" lengthAdjust="spacingAndGlyphs" fill="#e6eeff">Boomi to CPI</text>
+<path d="M338 322v62" stroke="#24458c"/>
+<path transform="translate(360 322) scale(1.25)" d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16" fill="none" stroke="#2f9bff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="360" y="380" font-size="16" textLength="106" lengthAdjust="spacingAndGlyphs" fill="#e6eeff">Groovy &amp; XSLT</text>
+<path d="M488 322v62" stroke="#24458c"/>
+<path transform="translate(510 322) scale(1.25)" d="M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4M12 15v2" fill="none" stroke="#2f9bff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="510" y="380" font-size="16" textLength="122" lengthAdjust="spacingAndGlyphs" fill="#e6eeff">OAuth 2.0 &amp; PGP</text>
+</g>
+<rect x="728" y="56" width="404" height="308" rx="16" fill="#1660ff" opacity=".18"/><rect x="736" y="64" width="388" height="292" rx="12" fill="#050d2a" stroke="#2a72ff" stroke-width="1.5"/><path d="M737 96h386" stroke="#24458c"/><circle cx="756" cy="80" r="5" fill="#ff5f57"/><circle cx="773" cy="80" r="5" fill="#febc2e"/><circle cx="790" cy="80" r="5" fill="#28c840"/>
+
+<g font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="14.5" fill="#d7e4ff" xml:space="preserve"><text x="810" y="85" fill="#9db8f5">processMessage.groovy</text>
+<text x="756" y="130">Message processData(Message msg) {</text>
+<text x="774" y="160"><tspan fill="#5aa2ff">def</tspan> id = msg.getHeader(</text>
+<text x="810" y="186"><tspan fill="#5ee6b0">"SAP_MessageProcessingLogID"</tspan>,</text>
+<text x="810" y="212">String)</text>
+<text x="774" y="242">msg.setProperty(<tspan fill="#5ee6b0">"mplId"</tspan>, id)</text>
+<text x="774" y="272"><tspan fill="#5aa2ff">return</tspan> msg</text>
+<text x="756" y="302">}</text>
+</g><g font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15" fill="#fff" text-anchor="middle"><path d="M736 402h388" stroke="#35a4ff" stroke-width="2"/>
+<rect x="736" y="384" width="79" height="36" rx="8" fill="#071641" stroke="#2a72ff" stroke-width="1.5"/><text x="775.5" y="407">S/4HANA</text>
+<rect x="839" y="384" width="79" height="36" rx="8" fill="#071641" stroke="#2a72ff" stroke-width="1.5"/><text x="878.5" y="407">iFlow</text>
+<rect x="942" y="384" width="79" height="36" rx="8" fill="#071641" stroke="#2a72ff" stroke-width="1.5"/><text x="981.5" y="407">JMS</text>
+<rect x="1045" y="384" width="79" height="36" rx="8" fill="#071641" stroke="#2a72ff" stroke-width="1.5"/><text x="1084.5" y="407">3rd Party</text>
+</g><path d="M0 446h640l10-9h550" fill="none" stroke="#1c7dff" stroke-width="1.5"/></svg>
